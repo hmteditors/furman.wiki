@@ -1,3 +1,6 @@
 # Ongoing Research Questions #
 
 This wiki contains notes on any oddities or interesting things noted during the course of editing. Be sure to be as detailed as possible in your references (URNs preferred). It's always a good idea to throw in a URN for an image if you're noting an interesting visual mark.
+
+Unsure of comma looking mark on either side of σευ. This is book 16 line 31. Should this be marked in the xml later on?
+urn:cite:hmt:vaimg.VA206VN-0708@0.593,0.3261,0.089,0.0406
