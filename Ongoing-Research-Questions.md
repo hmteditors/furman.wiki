@@ -6,13 +6,7 @@ This wiki contains notes on any oddities or interesting things noted during the 
 
 Should we do some sort of paleography for the scholia?
 
-Is this a ligature:
-
-> urn:cite:hmt:vaimg.VA206VN-0708@0.814,0.2322,0.037,0.0293
-
 Do we include the punctuation?
-
-> urn:cite:hmt:vaimg.VA206VN-0708@0.886,0.2276,0.037,0.0293
 
 ## XML EDITING
 
