@@ -44,6 +44,9 @@
 [-ρα](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3289,0.2984,0.0114,0.0129)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.3289,0.2984,0.0114,0.0129
 
+[-πα](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4481,0.3552,0.0157,0.012)
+> urn:cite:hmt:vaimg.VA206VN-0708@0.4481,0.3552,0.0157,0.012
+
 ##ωι
 
 [-γωι](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4519,0.2992,0.0109,0.0111)
