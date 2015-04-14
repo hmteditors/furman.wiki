@@ -34,10 +34,10 @@
 [-τως](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3261,0.2869,0.0098,0.0111)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.3261,0.2869,0.0098,0.0111
 
-##ενον
+##ον
 
-[-μενον](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4414,0.287,0.0238,0.0104)
-> urn:cite:hmt:vaimg.VA206VN-0708@0.4414,0.287,0.0238,0.0104
+[-νον](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.451,0.2875,0.0168,0.0113)
+> urn:cite:hmt:vaimg.VA206VN-0708@0.451,0.2875,0.0168,0.0113
 
 ##α
 
