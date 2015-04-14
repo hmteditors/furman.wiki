@@ -1,32 +1,50 @@
-τῆς
+##ης
+
+[τῆς](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3981,0.2395,0.012,0.0136)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.3981,0.2395,0.012,0.0136
 
--νῆς
+[-νῆς](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4202,0.2393,0.0118,0.0119)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.4202,0.2393,0.0118,0.0119
 
-τῶν
+##ων
+
+[τῶν](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.299,0.2538,0.0088,0.0102)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.299,0.2538,0.0088,0.0102
 
-αῦτα
+##τα
+
+[αῦτα](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.2855,0.2527,0.0144,0.0104)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.2855,0.2527,0.0144,0.0104
 
-ὄντα
+[ὄντα](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4418,0.2517,0.0166,0.0116)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.4418,0.2517,0.0166,0.0116
 
--τος
+##ος
+
+[-τος](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3035,0.2651,0.0092,0.0097)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.3035,0.2651,0.0092,0.0097
 
--χου-
+##ου
+
+[-χου-](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3933,0.2782,0.0142,0.0123)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.3933,0.2782,0.0142,0.0123
 
--τως
+##ως
+
+[-τως](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3261,0.2869,0.0098,0.0111)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.3261,0.2869,0.0098,0.0111
 
--μενον
+##ενον
+
+[-μενον](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4414,0.287,0.0238,0.0104)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.4414,0.287,0.0238,0.0104
 
--ρα
+##α
+
+[-ρα](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3289,0.2984,0.0114,0.0129)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.3289,0.2984,0.0114,0.0129
 
--γωι
+##ωι
+
+[-γωι](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4519,0.2992,0.0109,0.0111)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.4519,0.2992,0.0109,0.0111
