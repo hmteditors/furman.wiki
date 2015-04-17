@@ -59,3 +59,12 @@
 ##ους
 [-λους](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4576,0.2201,0.0113,0.0087)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.4576,0.2201,0.0113,0.0087
+
+[-λους](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3662,0.2785,0.01,0.0078)
+> urn:cite:hmt:vaimg.VA206VN-0708@0.3662,0.2785,0.01,0.0078
+
+##στο
+[-στο](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4532,0.2753,0.0112,0.0112)
+> urn:cite:hmt:vaimg.VA206VN-0708@0.4532,0.2753,0.0112,0.0112
+
+
