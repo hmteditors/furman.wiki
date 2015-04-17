@@ -29,6 +29,9 @@
 [-χου-](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3933,0.2782,0.0142,0.0123)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.3933,0.2782,0.0142,0.0123
 
+[-λου](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3059,0.4143,0.009,0.0098)
+> urn:cite:hmt:vaimg.VA206VN-0708@0.3059,0.4143,0.009,0.0098
+
 ##ως
 
 [-τως](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3261,0.2869,0.0098,0.0111)
