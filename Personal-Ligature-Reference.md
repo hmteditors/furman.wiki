@@ -37,3 +37,6 @@
 [-σπ](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4689,0.1532,0.0135,0.0109)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.4689,0.1532,0.0135,0.0109
 
+##στο
+[-στο](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4532,0.2753,0.0112,0.0112)
+> urn:cite:hmt:vaimg.VA206VN-0708@0.4532,0.2753,0.0112,0.0112
