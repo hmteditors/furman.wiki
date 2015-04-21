@@ -67,6 +67,6 @@
 > urn:cite:hmt:vaimg.VA206VN-0708@0.3662,0.2785,0.01,0.0078
 
 
-##εν
-[-κεν](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.46,0.489,0.017,0.0145)
+##ην
+[-κην](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.46,0.489,0.017,0.0145)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.46,0.489,0.017,0.0145
