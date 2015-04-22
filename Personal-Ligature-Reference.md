@@ -3,6 +3,8 @@
 [-εν](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4477,0.287,0.0098,0.0105)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.4477,0.287,0.0098,0.0105
 
+[-εν-](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.262,0.5734,0.0409,0.017)
+> urn:cite:hmt:vaimg.VA206VN-0708@0.262,0.5734,0.0409,0.017
 
 ##ου
 
