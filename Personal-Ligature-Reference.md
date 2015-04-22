@@ -3,10 +3,7 @@
 [-εν](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.4477,0.287,0.0098,0.0105)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.4477,0.287,0.0098,0.0105
 
-[-εν-](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.262,0.5734,0.0409,0.017)
-> urn:cite:hmt:vaimg.VA206VN-0708@0.262,0.5734,0.0409,0.017
-
-[-μενα](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.29,0.5761,0.0129,0.0144)
+[-εν-](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.29,0.5761,0.0129,0.0144)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.29,0.5761,0.0129,0.0144
 
 ##ου
