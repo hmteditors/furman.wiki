@@ -84,3 +84,8 @@
 
 [κας](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3658,0.5858,0.016,0.0111)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.3658,0.5858,0.016,0.0111
+
+##εν
+
+[-ρεν](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.304,0.6101,0.0077,0.0133
+> urn:cite:hmt:vaimg.VA206VN-0708@0.304,0.6101,0.0077,0.0133
