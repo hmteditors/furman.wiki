@@ -82,6 +82,9 @@
 [-κην](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.46,0.489,0.017,0.0145)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.46,0.489,0.017,0.0145
 
+[-στην](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.445,0.7129,0.0098,0.0118)
+> urn:cite:hmt:vaimg.VA206VN-0708@0.445,0.7129,0.0098,0.0118
+
 ##ας
 
 [τὰς θνητὰς](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.2611,0.5875,0.0494,0.012)
