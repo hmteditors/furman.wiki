@@ -112,5 +112,5 @@
 > urn:cite:hmt:vaimg.VA206VN-0708@0.3902,0.6918,0.0103,0.0097
 
 ##ν 
-[-ων}(http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA252VN-0754@0.8879,0.2273,0.0201,0.015)
+[-ων](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA252VN-0754@0.8879,0.2273,0.0201,0.015)
 > urn:cite:hmt:vaimg.VA252VN-0754@0.8879,0.2273,0.0201,0.015
