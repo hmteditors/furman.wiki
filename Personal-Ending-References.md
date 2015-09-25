@@ -1,3 +1,8 @@
+##αι
+
+[ται](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3481,0.8142,0.0076,0.0087)
+>urn:cite:hmt:vaimg.VA206VN-0708@0.3481,0.8142,0.0076,0.0087
+
 ##ης
 
 [τῆς](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3981,0.2395,0.012,0.0136)
