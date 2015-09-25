@@ -52,6 +52,7 @@
 
 [-στην](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.445,0.7129,0.0098,0.0118)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.445,0.7129,0.0098,0.0118
+
 ##ης
 
 [τῆς](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.3981,0.2395,0.012,0.0136)
