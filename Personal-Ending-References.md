@@ -92,6 +92,9 @@
 [-νον](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA206VN-0708@0.451,0.2875,0.0168,0.0113)
 > urn:cite:hmt:vaimg.VA206VN-0708@0.451,0.2875,0.0168,0.0113
 
+[τέον](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA207VN-0709@0.2735,0.3822,0.0148,0.014)
+> urn:cite:hmt:vaimg.VA207VN-0709@0.2735,0.3822,0.0148,0.014
+
 ##ν 
 
 [-ων](http://www.homermultitext.org/hmt-digital/images?request=GetIIPMooViewer&urn=urn:cite:hmt:vaimg.VA252VN-0754@0.8879,0.2273,0.0201,0.015)
