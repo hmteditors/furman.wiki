@@ -43,8 +43,8 @@ Validation run:
 Validation cleared:  
 
 ##208r##
-Paleography of Iliad:   
-Visual inventory of Iliad:   
+Paleography of Iliad: started  
+Visual inventory of Iliad: done  
 Hard-copy editing of Iliad:    
 XML editing of Iliad:    
 Visual inventory of scholia:   
