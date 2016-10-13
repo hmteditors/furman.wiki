@@ -2,7 +2,7 @@
 Paleography of Iliad: done   
 Visual inventory of Iliad: done   
 Hard-copy editing of Iliad:     
-XML editing of Iliad:     
+XML editing of Iliad: done    
 Visual inventory of scholia:done   
 Paleography of scholia: done   
 XML editing of scholia:   
