@@ -14,6 +14,9 @@ To open
 cd Desktop  
 cd vm2015/   
 vagrant up   
+or
+cd editors-vm/
+vagrant up
 
 Accessories   
 LXTerminal  
